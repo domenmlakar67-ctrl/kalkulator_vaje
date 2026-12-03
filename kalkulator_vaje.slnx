@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="kalkulator_vaje/kalkulator_vaje.csproj" />
+  <Project Path="timer_vaja/timer_vaja.csproj" />
+  <Project Path="to_do_list/to_do_list.csproj" />
+  <Project Path="WinFormsApp1/ClickTimer.csproj" />
+</Solution>
